@@ -11599,6 +11599,13 @@
         "lowest": 0,
         "median": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-08",
+        "best": 0,
+        "lowest": 0,
+        "median": 0,
+        "count": 0
       }
     ],
     "all": [
@@ -23182,6 +23189,13 @@
       },
       {
         "date": "2026-12-07",
+        "best": 0,
+        "lowest": 0,
+        "median": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-08",
         "best": 0,
         "lowest": 0,
         "median": 0,
@@ -34803,6 +34817,13 @@
         "lowest": 665.0,
         "median": 741.82,
         "count": 8
+      },
+      {
+        "date": "2026-12-08",
+        "best": 665.0,
+        "lowest": 665.0,
+        "median": 741.82,
+        "count": 8
       }
     ],
     "all": [
@@ -46396,6 +46417,13 @@
         "best": 480.0,
         "lowest": 480.0,
         "median": 687.82,
+        "count": 10
+      },
+      {
+        "date": "2026-12-08",
+        "best": 480.0,
+        "lowest": 480.0,
+        "median": 684.32,
         "count": 10
       },
       {
