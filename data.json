@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:26:41Z",
+  "updated": "2026-12-09T06:03:34Z",
   "watches": {
     "vaer_c5_recon_solar": {
       "name": "Vaer C5 Recon Field Solar 40mm",
@@ -38,11 +38,11 @@
       "image_url": "https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455533.png",
       "target_price": 575,
       "excellent_price": 450,
-      "best_price": 665.0,
+      "best_price": 655.0,
       "best_source": "eBay",
-      "best_link": "https://www.ebay.com/itm/800903440861?_skw=%22H70455533%22&hash=itemba7990a9dd:g:-s8AAeSwYyFq9GPW",
-      "lowest_price": 665.0,
-      "median_price": 741.82,
+      "best_link": "https://www.ebay.com/itm/801021499886?_skw=%22H70455533%22&hash=itemba809a19ee:g:DAcAAeSwt-9rCaHZ",
+      "lowest_price": 655.0,
+      "median_price": 688.64,
       "listings": [
         {
           "source": "Reddit",
@@ -57,6 +57,14 @@
           "condition": "Used / forum listing",
           "title": "Hamilton Hamilton Khaki Field automatic 38mm full set $550 Reddit 2\u00a0weeks ago",
           "link": "https://www.watchpatrol.net/listing/3820403/"
+        },
+        {
+          "source": "eBay",
+          "price": 655.0,
+          "condition": "Pre-owned - Good",
+          "title": "Hamilton Khaki Field Auto H70455533 38mm ETA 2824-2 Black Dial Box Papers",
+          "link": "https://www.ebay.com/itm/801021499886?_skw=%22H70455533%22&hash=itemba809a19ee:g:DAcAAeSwt-9rCaHZ",
+          "item_id": "v1|801021499886|0"
         },
         {
           "source": "eBay",
