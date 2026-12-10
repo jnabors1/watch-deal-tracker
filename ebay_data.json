@@ -46,7 +46,7 @@
       },
       {
         "source": "eBay",
-        "price": 732.95,
+        "price": 688.64,
         "condition": "Pre-owned - Excellent",
         "title": "HAMILTON Khaki Field Auto H70455533 Automatic 38mm Stainless Steel Mens Watch",
         "link": "https://www.ebay.com/itm/407359536242?_skw=%22H70455533%22&hash=item5ed8853c72:g:-s8AAeSwYyFq9GPW",
@@ -75,6 +75,14 @@
         "title": "Hamilton Khaki Field H70455533 ETA 2824-2 Automatic 38mm Leather Watch",
         "link": "https://www.ebay.com/itm/307271034597?_skw=%22H70455533%22&hash=item478ac7e6e5:g:WekAAeSw5uVq7uL~",
         "item_id": "v1|307271034597|0"
+      },
+      {
+        "source": "eBay",
+        "price": 454.74,
+        "condition": "D'occasion \u2013 Excellent",
+        "title": "Hamilton Khaki Field Auto 38mm H70455533 Automatic Watch Brown Leather - Watch O",
+        "link": "https://www.ebay.com/itm/336937143332?_skw=%22Hamilton+Khaki+Field+Auto+38mm%22&hash=item4e7304cc24:g:YRoAAeSwQ9prGtL9",
+        "item_id": "v1|336937143332|0"
       }
     ]
   }
